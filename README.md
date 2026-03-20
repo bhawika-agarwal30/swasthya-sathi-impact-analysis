@@ -25,4 +25,4 @@ This project presents a data-backed evaluation of the Swasthya Sathi health insu
 - Survey-Based Research
 
 ## Project File
-[View Full Project] (https://drive.google.com/file/d/1Mi94OZZremXx2gRln8PhyurQwaRX5Xs4/view?usp=sharing)
+[View Full Project](https://drive.google.com/file/d/1Mi94OZZremXx2gRln8PhyurQwaRX5Xs4/view?usp=sharing)
